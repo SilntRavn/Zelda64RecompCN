@@ -77,3 +77,7 @@ Windows 构建需要：
 ## 致谢
 
 感谢 Zelda64Recomp、N64: Recompiled、RT64、RmlUi、FreeType、lunasvg、Gamepad Motion Helpers 以及其他依赖项目的作者和贡献者。
+
+## 原创内容许可
+
+SilntRavn 有权独立授权且未另行许可的原创内容采用 [MIT + NO CLAUDE (MITNC-1.0)](LICENSE-MITNC)。上游作品及受其许可约束的修改、第三方素材和已按其他条款发布的内容沿用各自的许可。

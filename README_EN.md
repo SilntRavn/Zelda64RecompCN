@@ -98,3 +98,7 @@ After verification succeeds, compress the package under `release/` and upload it
 ## Thanks
 
 Thanks to the authors and contributors of Zelda64Recomp, N64: Recompiled, RT64, RmlUi, FreeType, lunasvg, Gamepad Motion Helpers, and the other dependency projects.
+
+## License for original work
+
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE-MITNC) applies only to original work by SilntRavn that SilntRavn can license independently and that has no other license. Upstream works, modifications covered by upstream licenses, third-party assets, and material already released under other terms retain their respective licenses.
